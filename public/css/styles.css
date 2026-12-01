@@ -1842,6 +1842,11 @@ tr:last-child td {
   }
   .detail-media {
     min-height: 280px;
+    max-height: 300px;
+  }
+  .detail-media > img {
+    object-fit: cover;
+    object-position: center;
   }
   .dept-band {
     border-radius: 0 40px 0 0;
@@ -4397,6 +4402,11 @@ a.dlg-btn {
 @media (max-width: 860px) {
   .detail-media {
     min-height: 220px;
+    max-height: 260px;
+  }
+  .detail-media > img {
+    object-fit: cover;
+    object-position: center;
   }
 }
 
