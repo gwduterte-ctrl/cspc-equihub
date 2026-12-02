@@ -5075,3 +5075,42 @@ html {
     transform: none;
   }
 }
+.detail {
+  display: flex;
+  gap: 3.5rem;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2rem;
+  margin: 0.75rem 0 1rem;
+}
+.detail .facts {
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0;
+}
+.detail .facts div {
+  grid-template-columns: 150px auto;
+  gap: 1.5rem;
+}
+.detail-proof {
+  flex: 0 0 220px;
+  margin: 0;
+}
+.detail-proof .proof {
+  max-width: 100%;
+  margin: 0;
+}
+.detail-proof figcaption {
+  margin-top: 0.35rem;
+  text-align: center;
+}
+@media (max-width: 640px) {
+  .detail {
+    flex-direction: column;
+  }
+  .detail-proof {
+    flex-basis: auto;
+    width: 100%;
+    max-width: 280px;
+  }
+}
