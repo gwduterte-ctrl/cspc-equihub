@@ -1810,13 +1810,31 @@ tr:last-child td {
 }
 .login-hint {
   display: flex;
-  align-items: center;
-  gap: 0.35rem;
-  margin-top: 0.8rem;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  padding: 0.7rem 0.9rem;
+  background: var(--b50);
+  border: 1px solid var(--b200);
+  border-radius: 10px;
+  font-size: 0.82rem;
+  color: var(--b900);
+  line-height: 1.45;
 }
 .login-hint .material-icons {
-  font-size: 1rem;
+  font-size: 1.1rem;
   color: var(--b600);
+  flex: none;
+  margin-top: 0.05rem;
+}
+.login-hint a {
+  font-weight: 600;
+  color: var(--b600);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.login-hint a:hover {
+  color: var(--b800);
 }
 @media (max-width: 860px) {
   .hero2 {

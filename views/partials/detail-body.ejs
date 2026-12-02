@@ -24,6 +24,11 @@
     </dl>
     <% if (ok) { %><a class="btn" href="/borrow/<%= e.id %>" data-modal><span class="material-icons" aria-hidden="true">edit_calendar</span>Borrow this equipment</a>
     <% } else { %><span class="btn is-disabled" aria-disabled="true">Currently unavailable</span><% } %>
-    <% if (!isUser) { %><p class="muted small login-hint"><span class="material-icons" aria-hidden="true">lock</span>Only logged-in CSPC accounts can borrow. <a href="/login">Log in</a> or <a href="/register">sign up</a>.</p><% } %>
+    <% if (!isUser) { %>
+    <div class="login-hint">
+      <span class="material-icons" aria-hidden="true">lock</span>
+      <span>Only logged-in CSPC accounts can borrow. <a href="/login">Log in</a> or <a href="/register">create an account</a> to continue.</span>
+    </div>
+    <% } %>
   </div>
 </article>
