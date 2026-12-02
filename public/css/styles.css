@@ -5075,25 +5075,24 @@ html {
     transform: none;
   }
 }
+/* ===== Request detail: facts + return-proof photo side by side in one card ===== */
 .detail {
   display: flex;
-  gap: 3.5rem;
-  justify-content: flex-start;
   align-items: flex-start;
-  gap: 2rem;
+  gap: 2.5rem;
   margin: 0.75rem 0 1rem;
 }
 .detail .facts {
-  flex: 0 1 auto;
+  flex: 1 1 0;
   min-width: 0;
   margin: 0;
 }
 .detail .facts div {
-  grid-template-columns: 150px auto;
+  grid-template-columns: 150px 1fr;
   gap: 1.5rem;
 }
 .detail-proof {
-  flex: 0 0 220px;
+  flex: 0 0 320px;
   margin: 0;
 }
 .detail-proof .proof {
@@ -5107,10 +5106,15 @@ html {
 @media (max-width: 640px) {
   .detail {
     flex-direction: column;
+    gap: 1.25rem;
+  }
+  .detail .facts div {
+    grid-template-columns: 1fr;
+    gap: 0;
   }
   .detail-proof {
     flex-basis: auto;
     width: 100%;
-    max-width: 280px;
+    max-width: 320px;
   }
 }
