@@ -4408,6 +4408,9 @@ a.dlg-btn {
     object-fit: cover;
     object-position: center;
   }
+  .detail-card {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* =====================  about page  ===================== */
